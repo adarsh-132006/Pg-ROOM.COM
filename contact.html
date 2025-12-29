@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - PG Room.com</title>
+  <style>
+    :root {
+      --primary: #2c7be5;
+      --primary-dark: #1a5bb8;
+      --bg: #f9fafc;
+      --text: #333;
+      --muted: #666;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .header-container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      color: var(--primary);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: var(--radius);
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      width: min(1100px, 92%);
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .contact-info {
+      background: #fff;
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    }
+    .contact-info h2 {
+      color: var(--primary-dark);
+      margin-bottom: 20px;
+    }
+    .contact-info p {
+      margin-bottom: 12px;
+      color: var(--muted);
+    }
+    .contact-info strong {
+      color: var(--primary);
+    }
+
+    .contact-form {
+      background: #fff;
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    }
+    .contact-form h2 {
+      color: var(--primary-dark);
+      margin-bottom: 20px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+      position: relative;
+    }
+    .form-group label {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      color: var(--muted);
+      transition: 0.3s;
+      pointer-events: none;
+    }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #ccc;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      outline: none;
+      transition: border 0.3s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--primary);
+    }
+    .form-group input:focus + label,
+    .form-group input:not(:placeholder-shown) + label,
+    .form-group textarea:focus + label,
+    .form-group textarea:not(:placeholder-shown) + label {
+      top: -10px;
+      left: 8px;
+      font-size: 0.8rem;
+      color: var(--primary);
+      background: #fff;
+      padding: 0 4px;
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    .submit-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 14px 20px;
+      border-radius: var(--radius);
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+    }
+    .submit-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    footer {
+      background: #fff;
+      border-top: 1px solid #e5e5e5;
+      margin-top: 40px;
+      padding: 20px 0;
+    }
+    .footer-container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      text-align: center;
+    }
+    footer p {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .contact-section {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>PG Room.com</h1>
+      <nav>
+        <ul>
+          <li><a href="/rooms.html">Rooms</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/help.html">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact-section">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p><strong>Address:</strong> PG Room.com HQ, Vadodara, Gujarat</p>
+      <p><strong>Email:</strong> support@pgroom.com</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p>We’re here to help you find the best PG accommodation. Reach out anytime!</p>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form">
+      <h2>Send Us a Message</h2>
+      <form>
+        <div class="form-group">
+          <input type="text" id="name" placeholder=" " required>
+          <label for="name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder=" " required>
+          <label for="email">Your Email</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" placeholder=" " required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 PG Room.com. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

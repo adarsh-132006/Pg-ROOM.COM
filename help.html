@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help - PG Room.com</title>
+  <style>
+    :root {
+      --primary: #2c7be5;
+      --primary-dark: #1a5bb8;
+      --bg: #f9fafc;
+      --text: #333;
+      --muted: #666;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .header-container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      color: var(--primary);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: var(--radius);
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Help Section */
+    .help-section {
+      width: min(1100px, 92%);
+      margin: 40px auto;
+    }
+    .help-section h2 {
+      font-size: 1.8rem;
+      color: var(--primary-dark);
+      margin-bottom: 20px;
+    }
+    .faq {
+      margin-bottom: 40px;
+    }
+    .faq-item {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    }
+    .faq-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+    .faq-item p {
+      color: var(--muted);
+    }
+
+    /* Contact Form */
+    .contact-form {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    }
+    .contact-form h3 {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: var(--radius);
+      font-size: 1rem;
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    .submit-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: var(--radius);
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .submit-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    footer {
+      background: #fff;
+      border-top: 1px solid #e5e5e5;
+      margin-top: 40px;
+      padding: 20px 0;
+    }
+    .footer-container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      text-align: center;
+    }
+    footer p {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1>PG Room.com</h1>
+      <nav>
+        <ul>
+          <li><a href="/rooms.html">Rooms</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/help.html">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="help-section">
+    <h2>Help & Support</h2>
+
+    <!-- FAQ Section -->
+    <div class="faq">
+      <div class="faq-item">
+        <h3>How do I book a PG room?</h3>
+        <p>Browse the listings, click "Contact Now" on the room you like, and fill out the form.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is Wi-Fi included in all rooms?</h3>
+        <p>Most rooms include Wi-Fi. Check the amenities listed for each room to confirm.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I visit the PG before booking?</h3>
+        <p>Yes, you can schedule a visit by contacting the owner through the "Contact Now" button.</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form">
+      <h3>Need More Help? Contact Us</h3>
+      <form>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" placeholder="Describe your issue..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <p>&copy; 2025 PG Room.com. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
